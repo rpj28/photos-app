@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+<?import javafx.collections.*?>
+<?import java.lang.*?>
+
+
+<GridPane 
+	xmlns="http://javafx.com/javafx/11"
+	xmlns:fx="http://javafx.com/fxml/1"
+	fx:controller="photos.view.searchController"
+	vgap="10" hgap="10">
+
+	
+    <Text text="Search Photos" GridPane.rowIndex="0" GridPane.columnIndex="0" GridPane.columnSpan="2"/>
+    <Label text="Search by Date Range:" GridPane.rowIndex="1" GridPane.columnIndex="0" GridPane.columnSpan="2"/>
+    <Label text="Start Date:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+    <DatePicker fx:id="start" GridPane.rowIndex="2" GridPane.columnIndex="1" />
+    <Label text="End Date:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+    <DatePicker fx:id="end" GridPane.rowIndex="3" GridPane.columnIndex="1" />
+    <Button fx:id="date" text="Search by Date" GridPane.rowIndex="4" GridPane.columnIndex="0" GridPane.columnSpan="2" onAction="#date"/>
+	<Label text="Search by Tags:" GridPane.rowIndex="5" GridPane.columnIndex="0" GridPane.columnSpan="2"/>
+    <Label text="Tag 1 Name:" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+    <TextField fx:id="name1" promptText="Tag Name" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+    <Label text="Tag 1 Value:" GridPane.rowIndex="7" GridPane.columnIndex="0"/>
+    <TextField fx:id="value1" promptText="Tag Value" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+    <Button fx:id="single" text="Search with 1 Tag" GridPane.rowIndex="8" GridPane.columnIndex="0" GridPane.columnSpan="2" onAction="#search1"/>
+    <Label text="Tag 2:" GridPane.rowIndex="9" GridPane.columnIndex="0"/>
+    <Label text="Tag 2 Name:" GridPane.rowIndex="10" GridPane.columnIndex="0"/>
+    <TextField fx:id="name2" promptText="Tag Name" GridPane.rowIndex="10" GridPane.columnIndex="1"/>
+    <Label text="Tag 2 Value:" GridPane.rowIndex="11" GridPane.columnIndex="0"/>
+    <TextField fx:id="value2" promptText="Tag Value" GridPane.rowIndex="11" GridPane.columnIndex="1"/>
+    <ComboBox fx:id="searchtype" nodeOrientation="LEFT_TO_RIGHT" promptText="Search Type" visibleRowCount="2" GridPane.rowIndex="12" GridPane.columnIndex="0">
+        <items>
+            <FXCollections fx:factory="observableArrayList">
+                <String fx:value="AND" />
+                <String fx:value="OR" />
+            </FXCollections>
+        </items>
+    </ComboBox>
+    <Button fx:id="double" text="Search with 2 Tags" GridPane.rowIndex="13" GridPane.columnIndex="0" GridPane.columnSpan="2" onAction="#search2"/>
+    <Button fx:id="back" text="Back" GridPane.rowIndex="14" GridPane.columnIndex="0" onAction="#back"/>
+    <padding>
+		<Insets top="10" right="10" bottom="10" left="10"/>
+	</padding>
+</GridPane>

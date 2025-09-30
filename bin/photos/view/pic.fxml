@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.geometry.*?>
+
+
+<GridPane 
+	xmlns="http://javafx.com/javafx/11"
+	xmlns:fx="http://javafx.com/fxml/1"
+	fx:controller="photos.view.picController"
+	vgap="10" hgap="10">
+
+    <ImageView fx:id="image" GridPane.rowIndex="0" GridPane.columnIndex="0" GridPane.columnSpan="4"/>
+    <Text fx:id="caption" GridPane.rowIndex="1" GridPane.columnIndex="0" GridPane.columnSpan="4"/>
+    <Text fx:id="date" GridPane.rowIndex="2" GridPane.columnIndex="0" GridPane.columnSpan="4"/>
+    <ListView fx:id="tags" GridPane.rowIndex="3" GridPane.columnIndex="0" GridPane.columnSpan="4"/>
+    <Button fx:id="change" text="Change Caption" GridPane.rowIndex="4" GridPane.columnIndex="0" onAction="#change"/>
+	<Button fx:id="add" text="Add Tag" GridPane.rowIndex="4" GridPane.columnIndex="1" onAction="#add"/>
+    <Button fx:id="delete" text="Delete Tag" GridPane.rowIndex="4" GridPane.columnIndex="2" onAction="#delete"/>
+    <Button fx:id="back" text="Back" GridPane.rowIndex="4" GridPane.columnIndex="3" onAction="#back"/>
+	<Button fx:id="prev" text="Previous" GridPane.rowIndex="5" GridPane.columnIndex="0" onAction="#prev"/>
+	<Button fx:id="next" text="Next" GridPane.rowIndex="5" GridPane.columnIndex="1" onAction="#next"/>
+	<padding>
+		<Insets top="10" right="10" bottom="10" left="10"/>
+	</padding>
+</GridPane>

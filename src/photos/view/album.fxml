@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.geometry.*?>
+
+
+<GridPane 
+	xmlns="http://javafx.com/javafx/11"
+	xmlns:fx="http://javafx.com/fxml/1"
+	fx:controller="photos.view.albumController"
+	vgap="10" hgap="10">
+
+    <Button fx:id="add" text="Add Photo" GridPane.rowIndex="0" GridPane.columnIndex="0" onAction="#add"/>
+	<Button fx:id="open" text="View Selected Photo" GridPane.rowIndex="0" GridPane.columnIndex="1" onAction="#open"/>
+    <Button fx:id="remove" text="Remove Selected Photo" GridPane.rowIndex="0" GridPane.columnIndex="2" onAction="#remove"/>
+	<Button fx:id="copy" text="Copy to Another Album" GridPane.rowIndex="0" GridPane.columnIndex="3" onAction="#copy"/>
+	<Button fx:id="move" text="Move to Another Album" GridPane.rowIndex="0" GridPane.columnIndex="4" onAction="#move"/>
+	<Button fx:id="search" text="Search Photos" GridPane.rowIndex="0" GridPane.columnIndex="5" onAction="#search"/>
+	<Button fx:id="view" text="Change View" GridPane.rowIndex="0" GridPane.columnIndex="6" onAction="#view"/>
+    <Button fx:id="back" text="Back" GridPane.rowIndex="0" GridPane.columnIndex="7" onAction="#back"/>
+    <ListView fx:id="images" GridPane.rowIndex="1" GridPane.columnIndex="0" GridPane.columnSpan="8"/>
+	<padding>
+		<Insets top="10" right="10" bottom="10" left="10"/>
+	</padding>
+</GridPane>

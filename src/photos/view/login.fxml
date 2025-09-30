@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+
+
+<GridPane 
+	xmlns="http://javafx.com/javafx/11"
+	xmlns:fx="http://javafx.com/fxml/1"
+	fx:controller="photos.view.loginController"
+	vgap="10" hgap="10">
+
+	
+    <Text text="Login" GridPane.rowIndex="0" GridPane.columnIndex="0" GridPane.columnSpan="2"/>
+    <Label text="Username:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+	<TextField fx:id="username" prefColumnCount="10" promptText="username" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+    <Button fx:id="login" text="Log In" GridPane.rowIndex="2" GridPane.columnIndex="0" onAction="#login"/>
+    <Text fx:id="loginres" GridPane.rowIndex="3" GridPane.columnIndex="0" GridPane.columnSpan="2"/>
+	<padding>
+		<Insets top="10" right="10" bottom="10" left="10"/>
+	</padding>
+</GridPane>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.geometry.*?>
+
+
+<GridPane 
+	xmlns="http://javafx.com/javafx/11"
+	xmlns:fx="http://javafx.com/fxml/1"
+	fx:controller="photos.view.resultController"
+	vgap="10" hgap="10">
+
+	<Button fx:id="open" text="View Selected Photo" GridPane.rowIndex="0" GridPane.columnIndex="0" onAction="#open"/>
+	<Button fx:id="create" text="Create Album With Photos" GridPane.rowIndex="0" GridPane.columnIndex="1" onAction="#create"/>
+    <Button fx:id="back" text="Back" GridPane.rowIndex="0" GridPane.columnIndex="2" onAction="#back"/>
+    <ListView fx:id="images" GridPane.rowIndex="1" GridPane.columnIndex="0" GridPane.columnSpan="3"/>
+	<padding>
+		<Insets top="10" right="10" bottom="10" left="10"/>
+	</padding>
+</GridPane>

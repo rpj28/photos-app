@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+
+<GridPane
+    xmlns="http://javafx.com/javafx/11"
+    xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="photos.view.openController"
+    vgap="10" hgap="10">
+    <Button fx:id="create" text="New Album" GridPane.rowIndex="0" GridPane.columnIndex="0" onAction="#create"/>
+	<Button fx:id="open" text="Open Selected Album" GridPane.rowIndex="0" GridPane.columnIndex="1" onAction="#open"/>
+    <Button fx:id="delete" text="Delete Selected Album" GridPane.rowIndex="0" GridPane.columnIndex="2" onAction="#delete"/>
+    <Button fx:id="rename" text="Rename Selected Album" GridPane.rowIndex="0" GridPane.columnIndex="3" onAction="#rename"/>
+    <Button fx:id="logout" text="Log Out" GridPane.rowIndex="0" GridPane.columnIndex="4" onAction="#logout"/>
+    <ListView fx:id="openalbum" GridPane.rowIndex="1" GridPane.columnIndex="0" GridPane.columnSpan="5"/>
+    <padding>
+		<Insets top="10" right="10" bottom="10" left="10"/>
+	</padding>
+</GridPane>

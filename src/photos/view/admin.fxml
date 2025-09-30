@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<GridPane xmlns="http://javafx.com/javafx/11" xmlns:fx="http://javafx.com/fxml/1" fx:controller="photos.view.adminController">
+    <children>
+	<Button fx:id="add" onAction="#add" text="Add New User" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+    <Button fx:id="delete" onAction="#delete" text="Delete Selected User" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+    <Button fx:id="logout" onAction="#logout" text="Log Out" GridPane.columnIndex="3" GridPane.rowIndex="0" />
+    <ListView fx:id="adminView" GridPane.columnIndex="0" GridPane.columnSpan="4" GridPane.rowIndex="1" />
+    </children>
+   <columnConstraints>
+      <ColumnConstraints />
+      <ColumnConstraints />
+      <ColumnConstraints />
+      <ColumnConstraints />
+   </columnConstraints>
+   <rowConstraints>
+      <RowConstraints />
+      <RowConstraints />
+   </rowConstraints>
+</GridPane>

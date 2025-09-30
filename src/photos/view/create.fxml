@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+
+
+<GridPane 
+	xmlns="http://javafx.com/javafx/11"
+	xmlns:fx="http://javafx.com/fxml/1"
+	fx:controller="photos.view.createController"
+	vgap="10" hgap="10">
+
+    <Label text="Album Name:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+	<TextField fx:id="albumname" prefColumnCount="10" promptText="name" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+    <Button fx:id="create" text="Create" GridPane.rowIndex="2" GridPane.columnIndex="0" onAction="#create"/>
+    <Button fx:id="back" text="Back" GridPane.rowIndex="3" GridPane.columnIndex="0" onAction="#back"/>
+    <Text fx:id="createres" GridPane.rowIndex="4" GridPane.columnIndex="0" GridPane.columnSpan="2"/>
+	<padding>
+		<Insets top="10" right="10" bottom="10" left="10"/>
+	</padding>
+</GridPane>
